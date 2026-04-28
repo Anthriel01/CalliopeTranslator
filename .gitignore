@@ -1,0 +1,21 @@
+# Android
+*.apk
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+build/
+app/build/
+
+# IDE
+.idea/
+*.iml
+.gradle/
+local.properties
+captures/
+
+# Logs & Dumps
+*.log
+*.hprof
